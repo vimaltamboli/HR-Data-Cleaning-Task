@@ -1,0 +1,102 @@
+Employee_ID,Employee_Name,Age,Gender,Department,Job_Role,City,Joining_Date,Experience_Years,Monthly_Salary_INR,Attendance_Percent,Performance_Rating
+EMP001,Karan Mehta,24.0,Male,Operations,Process Associate,Delhi,26-04-2026,0,53000.0,90.3,Excellent
+EMP002,Aditya Mehta,39.0,Male,HR,HR Analyst,Jaipur,11-05-2018,13,21000.0,86.8,Excellent
+EMP003,Aarav Gupta,28.0,Other, it ,Finance Analyst,Hyderabad,10-08-2024,8,53000.0,78.3,Average
+EMP004,Isha Patel,24.0,Other,Sales,Business Development Executive,Jaipur,06-04-2022,2,30000.0,91.9,Excellent
+EMP005,Priya Agarwal,,Other,HR,Recruiter,Mumbai,19-11-2018,12,88000.0,91.1,Needs Improvement
+EMP006,Arjun Kumar,28.0,Female,Operations,Team Coordinator,Hyderabad,23-11-2018,8,47000.0,74.9,Good
+EMP007,Aditya Joshi,42.0,Other,IT,Software Developer,Mumbai,14-11-2025,8,105000.0,74.9,Very Good
+EMP008,Ananya Sharma,50.0,Male,Sales,Sales Executive,Hyderabad,18-06-2020,17,,82.0,Needs Improvement
+EMP009,Vimal Agarwal,50.0,Female,IT,IT Support,Lucknow,19-01-2026,18,58000.0,74.3,Average
+EMP010,Riya Kumar,44.0,Other,sales,IT Support,Hyderabad,17-01-2024,17,51000.0,76.6,Average
+EMP011,Arjun Gupta,36.0,Other,Marketing,Digital Marketing Executive,Indore,23-06-2026,2,24000.0,87.9,Very Good
+EMP012,Nisha Sharma,40.0,Other,,Payroll Executive,Delhi,08-12-2023,14,50000.0,90.5,Excellent
+EMP013,Sneha Gupta,45.0,Female,Sales,Sales Executive,Bengaluru,02-04-2019,10,55000.0,99.2,Average
+EMP014,Sahil Joshi,50.0,Male,Marketing,Digital Marketing Executive,Hyderabad,05-01-2025,3,56000.0,92.9,Excellent
+EMP015,Amit Sharma,50.0,Male,Marketing,Content Specialist,Bengaluru,19-09-2024,0,59000.0,77.2,Average
+EMP016,Aditya Yadav,23.0,Male,Marketing,Digital Marketing Executive,Lucknow,17-03-2026,2,80000.0,98.4,Average
+EMP017,Vimal Rathore,37.0,Female,Hr,Business Development Executive,Hyderabad,17-05-2020,13,87000.0,83.1,Excellent
+EMP018,Ananya Sharma,24.0,Other,Finance,Payroll Executive,Mumbai,09-07-2020,4,26000.0,87.7,Needs Improvement
+EMP019,Vivaan Patel,,Male,HR,HR Analyst,Mumbai,26-07-2020,1,26000.0,78.4,Very Good
+EMP020,Riya Jain,38.0,Male,IT,IT Support,Indore,10-02-2026,4,91000.0,75.7,Needs Improvement
+EMP021,Pooja Rathore,34.0,Male,Operations,Process Associate,Delhi,01-10-2022,11,70000.0,71.8,Good
+EMP022,Pooja Gupta,28.0,Female,HR,HR Executive,Bengaluru,19-02-2020,6,86000.0,83.9,Needs Improvement
+EMP023,  Nisha Sharma ,46.0,Male,Finance,Accountant,Pune,06-02-2019,17,24000.0,82.2,Very Good
+EMP024,Kavya Sharma,48.0,Female,IT,IT Support,Lucknow,29-08-2018,12,39000.0,78.6,Excellent
+EMP025,Priya Mehta,43.0,Male,Operations,Process Associate,Jaipur,27-09-2019,15,42000.0,92.4,Needs Improvement
+EMP026,Rohan Sharma,39.0,Other,HR,HR Executive,Pune,22-08-2023,15,85000.0,72.1,Needs Improvement
+EMP027,Riya Mehta,48.0,Other,Operations,Process Associate,Jaipur,12-07-2022,7,33000.0,88.6,Very Good
+EMP028,Neha Mehta,39.0,Other,Operations,Process Associate,Hyderabad,12-11-2023,18,58000.0,77.2,Very Good
+EMP029,Aditya Sharma,42.0,Female,IT,Data Analyst,Delhi,16-02-2023,9,58000.0,72.2,Average
+EMP030,Karan Patel,29.0,Female,Marketing,Digital Marketing Executive,Lucknow,30-11-2021,4,,95.0,Good
+EMP031,Nisha Singh,46.0,Other,Marketing,Digital Marketing Executive,Pune,02-02-2018,16,103000.0,77.9,Needs Improvement
+EMP032,Manish Mehta,38.0,Other,Operations,Team Coordinator, jaipur ,20-01-2021,4,54000.0,90.6,Good
+EMP033,Sneha Singh,36.0,Male,Marketing,Digital Marketing Executive,Hyderabad,28-07-2018,8,29000.0,93.1,Good
+EMP034,Sneha Yadav,44.0,Male,IT,Software Developer,Delhi,09-03-2024,14,108000.0,98.4,Average
+EMP035,Rahul Kumar,22.0,Male,Marketing,Digital Marketing Executive,Bengaluru,13-07-2024,2,88000.0,80.9,Needs Improvement
+EMP036,Isha Yadav,27.0,Female,Sales,Account Manager,Pune,24-06-2025,7,31000.0,97.8,Average
+EMP037,Rohan Rathore,46.0,Female,IT,IT Support,Mumbai,16-08-2022,5,21000.0,78.0,Needs Improvement
+EMP038,Vimal Jain,,Female,Finance,Finance Analyst,Mumbai,12-04-2023,1,46000.0,76.7,Average
+EMP039,Neha Patel,31.0,Other,Finance,Payroll Executive,Indore,12-10-2018,8,116000.0,90.4,Excellent
+EMP040,Riya Singh,21.0,Male,Sales,Sales Executive,Indore,05-12-2020,1,40000.0,80.4,Good
+EMP041,Riya Mehta,40.0,Female,Finance,Accountant,Indore,19-04-2019,16,67000.0,70.1,Excellent
+EMP042,Aditya Agarwal,44.0,female,Operations,Process Associate,Hyderabad,31-01-2022,6,73000.0,89.9,Needs Improvement
+EMP043,Sneha Patel,49.0,Female,Operations,Process Associate,Bengaluru,09-09-2023,9,57000.0,86.6,Average
+EMP044,Rohan Joshi,42.0,Other,,Finance Analyst,Indore,06-08-2025,12,113000.0,86.4,Needs Improvement
+EMP045,Riya Joshi,30.0,Other,Sales,Business Development Executive,Lucknow,27-10-2022,6,118000.0,83.3,Average
+EMP046,Priya Yadav,36.0,Other,Marketing,Marketing Analyst,Hyderabad,22-05-2025,5,28000.0,72.8,Average
+EMP047,Aarav Sharma,30.0,Male,Operations,Team Coordinator,Delhi,26-03-2020,7,36000.0,83.7,Excellent
+EMP048,Karan Gupta,43.0,Other,IT,Data Analyst,Jaipur,18-07-2023,12,69000.0,96.8,Needs Improvement
+EMP049,Pooja Sharma,28.0,Other,Finance,Accountant,Delhi,21-10-2025,5,84000.0,83.7,Very Good
+EMP050,Pooja Joshi,37.0,Other,Operations,Process Associate,Indore,04-09-2024,17,58000.0,94.9,Excellent
+EMP051,Pooja Singh,49.0,Male,Finance,Payroll Executive,Bengaluru,05-05-2026,5,78000.0,93.0,Excellent
+EMP052,Aditya Rathore,41.0,Female,Finance,Accountant,Bengaluru,29-01-2021,7,74000.0,80.1,good
+EMP053,Rahul Rathore,25.0,Male,HR,HR Executive,Indore,05-08-2020,4,67000.0,82.2,Excellent
+EMP054,Kavya Joshi,34.0,Other,Finance,Accountant,Indore,27-04-2020,1,71000.0,84.3,Good
+EMP055,Nisha Joshi,45.0,Male,Sales,Business Development Executive,Mumbai,13-09-2022,12,,78.2,Very Good
+EMP056,Kavya Rathore,33.0,Male,HR,Recruiter,Pune,02-07-2025,10,104000.0,99.4,Excellent
+EMP057,Aarav Verma,50.0,Other,HR,Recruiter,Pune,21-08-2024,12,90000.0,96.0,Average
+EMP058,Pooja Patel,29.0,Female,HR,Recruiter,Bengaluru,02-09-2021,9,45000.0,92.6,Very Good
+EMP059,Nisha Sharma,47.0,Female,Sales,Sales Executive,Delhi,11-04-2023,2,20000.0,93.4,Needs Improvement
+EMP060,Rahul Mehta,28.0,Male,HR,Recruiter,Delhi,25-03-2018,6,97000.0,86.9,Average
+EMP061,Rohan Joshi,43.0,Other,Finance,Payroll Executive,Delhi,08-08-2026,8,65000.0,93.3,Average
+EMP062,Riya Agarwal,24.0,Female,Sales,Business Development Executive,Mumbai,16-04-2018,4,57000.0,72.3,Average
+EMP063,Arjun Joshi,,Male,HR,Recruiter,Indore,03-09-2025,9,94000.0,89.8,Needs Improvement
+EMP064,Amit Verma,41.0,Female,Marketing,Content Specialist,Lucknow,21-02-2018,10,71000.0,91.2,Very Good
+EMP065,Manish Yadav,44.0,Female,IT,IT Support,Indore,18-04-2025,16,52000.0,94.8,Excellent
+EMP066,Pooja Mehta,31.0,Female,Sales,Account Manager,Indore,2024/13/40,7,53000.0,80.1,Very Good
+EMP067,Neha Patel,26.0,Female,Sales,Account Manager,Bengaluru,18-05-2020,6,63000.0,86.7,Excellent
+EMP068,Amit Yadav,23.0,Male,IT,Data Analyst,Lucknow,28-01-2026,3,70000.0,89.4,Very Good
+EMP069,Karan Kumar,46.0,Other,Finance,Accountant,Bengaluru,17-01-2019,0,55000.0,89.9,Good
+EMP070,Nisha Patel,38.0,Female,Finance,Payroll Executive,Lucknow,09-11-2021,16,72000.0,78.1,Good
+EMP071,Nisha Rathore,24.0,Male,IT,Software Developer,Mumbai,16-07-2021,4,33000.0,92.2,Good
+EMP072,Arjun Mehta,39.0,Female,Operations,Operations Executive,Hyderabad,10-09-2024,16,54000.0,75.4,Needs Improvement
+EMP073,Vivaan Yadav,38.0,Female,Operations,Process Associate,Pune,28-01-2021,4,23000.0,89.1,Very Good
+EMP074,Amit Jain,48.0,Female,HR,Recruiter,Pune,09-06-2024,0,54000.0,125.0,Good
+EMP075,Aditya Joshi,24.0,Other,Finance,Payroll Executive,Jaipur,30-06-2022,2,80000.0,74.6,Excellent
+EMP076,Sneha Joshi,23.0,Other,Sales,Account Manager,Mumbai,01-05-2019,3,89000.0,93.3,Very Good
+EMP077,Sneha Singh,50.0,Other,Finance,Payroll Executive,Jaipur,02-05-2021,14,93000.0,88.3,Needs Improvement
+EMP078,Aditya Gupta,41.0,Male,IT,Software Developer,Delhi,19-12-2020,6,102000.0,74.7,Very Good
+EMP079,Karan Singh,43.0,Other,Finance,Finance Analyst,Lucknow,07-04-2021,15,22000.0,72.1,Average
+EMP080,Vimal Kumar,46.0,Male,Sales,Account Manager,Mumbai,01-06-2025,18,120000.0,89.4,Good
+EMP081,Priya Joshi,23.0,Other,IT,Data Analyst,Bengaluru,11-11-2019,1,119000.0,83.2,Very Good
+EMP082,Nisha Jain,30.0,Female,Operations,Operations Executive,Jaipur,20-01-2021,10,82000.0,96.7,Good
+EMP083,Riya Joshi,29.0,Male,Marketing,Marketing Analyst,Bengaluru,10-01-2019,-2,47000.0,87.3,Average
+EMP084,Riya Kumar,37.0,Other,Finance,Finance Analyst,Delhi,13-02-2021,14,41000.0,84.1,Very Good
+EMP085,Sneha Rathore,31.0,Female,Sales,Business Development Executive,Indore,21-10-2019,3,60000.0,94.4,Excellent
+EMP086,Ananya Verma,35.0,Female,HR,HR Analyst,Jaipur,12-07-2021,2,50000.0,89.7,Excellent
+EMP087,Isha Joshi,34.0,Female,Finance,Payroll Executive,Lucknow,08-02-2020,1,84000.0,92.8,Average
+EMP088,Amit Verma,38.0,Male,Sales,Account Manager,Mumbai,25-03-2021,4,74000.0,91.3,Good
+EMP089,Karan Verma,21.0,Female,,Digital Marketing Executive,Pune,30-07-2022,1,29000.0,85.0,Good
+EMP090,Amit Mehta,43.0,Female,Marketing,Marketing Analyst,Pune,29-08-2022,8,79000.0,81.5,Excellent
+EMP091,Sneha Patel,44.0,Other,Marketing,Content Specialist,Jaipur,13-10-2018,4,53000.0,78.5,Good
+EMP092,Nisha Jain,39.0,Female,Marketing,Content Specialist,Indore,01-09-2019,15,75000.0,83.7,Good
+EMP093,Karan Kumar,43.0,Male,IT,IT Support,Lucknow,31-05-2024,7,67000.0,91.2,Very Good
+EMP094,Rahul Yadav,42.0,Other,Finance,Finance Analyst,Delhi,22-07-2023,4,22000.0,96.2,Very Good
+EMP095,Rahul Kumar,37.0,Other,HR,HR Executive,Delhi,04-03-2018,14,110000.0,84.1,Good
+EMP096,Ananya Agarwal,40.0,Other,Sales,Business Development Executive,Hyderabad,15-04-2025,12,28000.0,88.8,Very Good
+EMP097,Priya Mehta,22.0,Other,Marketing,Digital Marketing Executive,Indore,19-08-2020,2,98000.0,99.4,Needs Improvement
+EMP098,Ananya Sharma,26.0,Female,Finance,Finance Analyst,Hyderabad,29-04-2018,6,23000.0,82.9,Average
+EMP099,Rohan Gupta,34.0,Male,Marketing,Digital Marketing Executive,Indore,24-08-2025,14,119000.0,88.6,Average
+EMP100,Pooja Agarwal,50.0,Female,Finance,Finance Analyst,Bengaluru,10-08-2019,18,47000.0,90.0,Very Good
+EMP013,Sneha Gupta,45.0,Female,Sales,Sales Executive,Bengaluru,02-04-2019,10,55000.0,99.2,Average
